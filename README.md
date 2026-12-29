@@ -27,3 +27,16 @@ Install all requirements:
 ```bash
 brew install gh 1password-cli tolgamorf/tap/env2op-cli
 ```
+
+## Available Casks
+
+| Cask | Description |
+|------|-------------|
+| [`cleanmymini`](https://github.com/hetGE/cleanmymini) | Menu bar app that frees disk space when it runs low |
+
+```bash
+brew install --cask hetge/tap/cleanmymini
+```
+
+No token is needed for the cask. Newer Homebrew versions ask you to trust a third-party tap first:
+`brew trust hetge/tap`.
