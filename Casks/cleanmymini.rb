@@ -2,8 +2,8 @@
 # `tools/release.sh` rewrites `version` and `sha256` below from the zip it builds, so this file
 # always matches the latest notarised release.
 cask "cleanmymini" do
-  version "1.1.1"
-  sha256 "741c4eb6500649d5a493a1fd6c85e016acbad6a7378133553e273ce36700924c"
+  version "1.1.2"
+  sha256 "6199096e24703169e640ac332ebfa306ced020a4879c495e92a51f697626dd2a"
 
   url "https://github.com/hetGE/cleanmymini/releases/download/v#{version}/CleanMyMini-#{version}.zip"
   name "CleanMyMini"
